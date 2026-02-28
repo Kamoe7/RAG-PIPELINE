@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-chroma
+langchain-ollama
+langchain-text-splitters
+langchain-core
+sentence-transformers
+chromadb
+rank-bm25
+pymupdf
+streamlit
+python-dotenv
